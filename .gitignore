@@ -4,3 +4,19 @@ node_modules
 __pycache__
 .*
 !.gitignore
+!.github/
+!.project-metadata.yaml
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
+
+# mdbook build artifacts
+docs/current/book/
+docs/current/src/d2/

@@ -47,3 +47,7 @@ There are three ways to launch this project on CML:
 3. **Manual Setup** - In a CML workspace, click "New Project", add a Project Name, select "Git" as the Initial Setup option, copy in the repo URL, click "Create Project". In this case, manual installation of the notebook dependencies is required by adding and running `!pip install -r requirements.txt` in the JupyterLab Notebook.
 
 Once the project has been initialized in a CML workspace, run either the `notebooks/dask-intro.ipynb` or `notebooks/distributed-xgboost-with-dask.ipynb` notebooks by starting a Python 3.9+ JupyterLab Session with 1 vCPU / 2 GiB for resourcing.
+
+## Developer's Guide
+
+For architecture reference, data/model specifications, deployment contracts, and validation rules, see the [Developer's Guide](https://rhill-cldr.github.io/CML_AMP_Dask_on_CML/). Source is in `docs/current/`.
