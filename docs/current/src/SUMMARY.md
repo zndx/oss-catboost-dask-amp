@@ -28,3 +28,7 @@
 - [Validation Rules Reference](./validation/rules.md)
 - [Building a Validation SDK](./validation/sdk-guide.md)
 - [GitHub Actions Integration](./validation/github-actions.md)
+
+# Roadmap
+
+- [CatBoost Migration](./roadmap/catboost-migration.md)
