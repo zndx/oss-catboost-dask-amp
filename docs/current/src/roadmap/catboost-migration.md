@@ -381,7 +381,7 @@ The Signals architecture combines five evidence sources via Dempster-Shafer theo
 | Amount anomaly | Z-score of transaction amount | 0.30 |
 | Velocity check | Transactions per time window | 0.30 |
 
-This produces belief intervals `[Bel(fraud), Pl(fraud)]` instead of a single confidence score — uncertainty-aware decisions where the gap between belief and plausibility flags transactions needing human review.
+This produces belief intervals `[Bel(fraud), Pl(fraud)]` instead of a single confidence score — uncertainty-aware decisions where the gap between belief and plausibility flags transactions needing human review. The evidence sources and risk levels map to the [SIGDG Financial Transaction Ontology](../reference/sigdg-fintx-ontology.md), which provides BFO-grounded categories for transaction risk classification, regulatory scope, and fraud detection processes.
 
 ---
 
