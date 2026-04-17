@@ -75,13 +75,13 @@ Roadmap Phase 3 (distributed CatBoost) and Phase 4 (Signals patterns) are explic
 ## Git workflow
 
 - **Remote**: `origin` points to `git@github.com:zndx/oss-catboost-dask-amp.git`. Authenticate via the deploy key mounted at the path configured by the operator (typically `~/.ssh/id_ed25519_oss_amp`). Confirm with `ssh -T git@github.com` — expect a "successfully authenticated" message that names the deploy key. If the check fails or returns "Permission denied", **stop**: record the failure mode in `docs/scratch/.../HHMMSS_auth.md`, open a GitHub issue on the repo, and wait for the operator. Do not try to work around the key (no PAT substitution, no pushing over HTTPS, no adding new keys).
-- **Branching**: Work on feature branches named `cai-migration-<phase>-<short-description>`. Never commit directly to `master`.
+- **Branching**: Work on feature branches named `cai-migration-<topic>` (examples: `cai-migration-runtime` for Stage 2; `cai-migration-catboost-phase1` for Stage 3; `cai-migration-catboost-phase2` for Stage 4 — the numbered suffixes reference *roadmap* phases, not this brief's Stages). Never commit directly to `master`.
 - **Commits**: Create new commits, never amend published commits. Every commit message ends with:
   ```
   Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
   ```
 - **Push policy**: `git push origin <branch>` only. Never `git push --force`, never `git push origin master`.
-- **PRs**: Open via `gh pr create --base master` with a summary of Phase 0 findings and the changes in the PR. Do not merge PRs yourself — that is the operator's call.
+- **PRs**: Open via `gh pr create --base master` with a summary of Stage 1 findings and the changes in the PR. Do not merge PRs yourself — that is the operator's call.
 - **No force-push, no history rewrites, no `git reset --hard`**. If something is broken, make a new commit that reverts or fixes it.
 
 ## Safety rails (hard constraints)
@@ -104,9 +104,9 @@ Roadmap Phase 3 (distributed CatBoost) and Phase 4 (Signals patterns) are explic
 ## What exists that you should read first
 
 1. `CLAUDE.md` — repository conventions (copyright headers, conventions, gitignore rules).
-2. `docs/current/src/roadmap/catboost-migration.md` — the four-phase plan, with concrete code for Phase 1.
-3. `utils/dask_utils.py` — the current Workers API wrapper. Primary target for Phase 1 runtime migration.
-4. `scripts/predict_fraud.py` — the inference contract. Primary target for Phase 2 CatBoost drop-in.
+2. `docs/current/src/roadmap/catboost-migration.md` — the roadmap's four-phase plan, with concrete code for *roadmap* Phase 1 (= this brief's Stage 3).
+3. `utils/dask_utils.py` — the current Workers API wrapper. Primary target for Stage 2 (runtime migration).
+4. `scripts/predict_fraud.py` — the inference contract. Primary target for Stage 3 (CatBoost drop-in).
 5. `.project-metadata.yaml` — AMP declarative config. Will need schema-version updates.
 
 ## Reusable patterns from the Atelier project (not checked in here)
